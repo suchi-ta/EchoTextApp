@@ -1,0 +1,5 @@
+streamlit
+streamlit_webrtc
+SpeechRecognition==3.10.1
+gTTS==2.5.1
+ffmpeg-python==0.2.0
